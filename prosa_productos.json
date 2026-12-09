@@ -24,7 +24,7 @@
       "subcategoria": "Clásicas",
       "descripcion": "Máscara clásica en tono azul con fórmula contra agua y efecto alargador de pestañas. Enriquecida con 4 aceites naturales: Hueso de Mamey, Sábila, Jojoba y Germen de Trigo. Cont. Net. 14 g.",
       "imagen": "img/prosa/15152.jpg",
-      "agotado": false
+      "agotado": true
     },
     {
       "id": "p0003",
@@ -117,7 +117,7 @@
       "subcategoria": "Colección Especial",
       "descripcion": "Crystal Protein Gel: tratamiento transparente en máscara para pestañas. Ideal para fijar, acondicionar y dar brillo natural. Cont. Net. 18 g.",
       "imagen": "img/prosa/15157.jpg",
-      "agotado": false,
+      "agotado": true,
       "imagenes": [
         "img/prosa/15157.jpg",
         "img/prosa/15157_2.webp",
